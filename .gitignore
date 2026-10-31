@@ -1,0 +1,10 @@
+# PlatformIO build directory (hundreds of MBs of binaries and build artifacts)
+.pio/
+
+# VS Code workspace folder
+.vscode/
+
+# Windows OS temporary files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
