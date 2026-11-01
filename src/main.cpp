@@ -1,18 +1,16 @@
 #include <Arduino.h>
+#include "TrafficLight.h"
 
-// put function declarations here:
-int myFunction(int, int);
+// Creating instances of the signaler on GPIO 4, 5 and 6.
+TrafficLight junctionLight(4, 5, 6);
 
 void setup() {
-  // put your setup code here, to run once:
-  int result = myFunction(2, 3);
+  Serial.begin(115200);
+  delay(500);
+  Serial.println("[SYSTEM] Traffic Light Module Initialized");
+  junctionLight.begin();
 }
 
 void loop() {
-  // put your main code here, to run repeatedly:
-}
-
-// put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
+  junctionLight.update();
 }
