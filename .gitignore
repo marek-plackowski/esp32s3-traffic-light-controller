@@ -4,6 +4,10 @@
 # VS Code workspace folder
 .vscode/
 
+# JetBrains CLion workspace and CMake build directories
+.idea/
+cmake-build-*/
+
 # Windows OS temporary files
 Thumbs.db
 ehthumbs.db
