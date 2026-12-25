@@ -76,7 +76,7 @@ esp32s3-traffic-light-controller/
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/marek-plackowski/esp32s3-traffic-light-controller.git](https://github.com/marek-plackowski/esp32s3-traffic-light-controller.git)
+   git clone https://github.com/marek-plackowski/esp32s3-traffic-light-controller.git
    ```
 2. Open the project folder in **CLion** (with PlatformIO plugin) or **VS Code**.
 3. Build and upload to the ESP32-S3 board:
