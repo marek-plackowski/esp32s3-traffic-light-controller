@@ -1,5 +1,11 @@
 # ESP32-S3 Traffic Light Controller
 
+[![Build & Test](https://github.com/marek-plackowski/esp32s3-traffic-light-controller/actions/workflows/ci.yml/badge.svg)](https://github.com/marek-plackowski/esp32s3-traffic-light-controller/actions/workflows/ci.yml)
+[![PlatformIO](https://img.shields.io/badge/PlatformIO-ESP32--S3-orange)](platformio.ini)
+[![C++](https://img.shields.io/badge/C%2B%2B-17-blue)](lib/TrafficLightCore)
+[![Tests](https://img.shields.io/badge/Unity%20Tests-7%20passed-brightgreen)](test)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Non-blocking traffic light state machine with a synchronized 4-digit TM1637 countdown timer, written in modern C++ using PlatformIO and the Arduino framework.
 
 ## Key Features
@@ -53,6 +59,9 @@ stateDiagram-v2
 
 ```text
 esp32s3-traffic-light-controller/
+├── .github/
+│   └── workflows/
+│       └── ci.yml                            # GitHub Actions: native tests + ESP32-S3 build
 ├── docs/
 │   ├── esp32s3-traffic-light-controller.png  # Wiring diagram (Cirkit Designer)
 │   ├── hardware-1.jpg                        # Physical prototype (front view)
@@ -68,6 +77,7 @@ esp32s3-traffic-light-controller/
 ├── test/
 │   └── test_fsm/
 │       └── test_traffic_light_fsm.cpp        # Native Unity unit tests (7 test cases)
+├── LICENSE                                   # MIT License
 ├── platformio.ini                            # ESP32-S3 N16R8 & native test environments
 └── README.md
 ```
@@ -77,6 +87,7 @@ esp32s3-traffic-light-controller/
 1. Clone the repository:
    ```bash
    git clone https://github.com/marek-plackowski/esp32s3-traffic-light-controller.git
+   cd esp32s3-traffic-light-controller
    ```
 2. Open the project folder in **CLion** (with PlatformIO plugin) or **VS Code**.
 3. Build and upload to the ESP32-S3 board:
@@ -110,5 +121,10 @@ The test suite verifies:
 - [x] Decouple FSM logic from `<Arduino.h>` to enable native unit testing in `test/`
 - [x] Add a hardware wiring schematic (Cirkit Designer) in `docs/`
 - [x] Add hardware photos and demo video
+- [x] Add automated GitHub Actions CI for host unit tests and ESP32-S3 firmware builds
 - [ ] Add a pedestrian crossing request button handled via GPIO interrupt and software debouncing
 - [ ] Scale the controller to coordinate multiple synchronized traffic lights (e.g., a 2-way or 4-way intersection)
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
